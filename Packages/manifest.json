@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "com.unity.ai.navigation": "2.0.6",
+    "com.unity.netcode.gameobjects": "2.4.2",
+    "com.unity.transport": "2.4.0",
+    "com.unity.xr.interaction.toolkit": "3.0.8",
+    "com.unity.xr.management": "4.5.0",
+    "com.unity.inputsystem": "1.11.2"
+  }
+}
